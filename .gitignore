@@ -1,0 +1,46 @@
+# MongoDB
+data/
+mongodb/
+*.db
+*.log
+
+# Node/Frontend
+riego-frontend/node_modules/
+riego-frontend/build/
+riego-frontend/dist/
+riego-frontend/.env
+riego-frontend/.env.local
+riego-frontend/npm-debug.log*
+
+# Java/Spring Boot
+riego-inteligente/target/
+riego-inteligente/*.log
+riego-inteligente/.DS_Store
+riego-inteligente/out/
+riego-inteligente/.idea/
+riego-inteligente/*.iml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+build/
+dist/
+target/
+*.class
+*.jar
+*.war
